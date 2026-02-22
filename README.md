@@ -1,4 +1,4 @@
-# AeroRisk — Network-Aware, ML-Driven B2C Travel Insurance Pricing Engine
+# AeroRisk — Network-Aware, ML-Driven B2B Travel Insurance Pricing Engine
 
 AeroRisk is a full-stack system that models the US aviation network as a graph, trains ML models on 7M+ real flight records, integrates historical weather data, and applies actuarial science to compute fair, route-specific travel insurance premiums — replacing the flat-rate pricing used by the industry today.
 
