@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --color-chart-blue: #4C78A8;
+  --color-chart-orange: #F58518;
+  --color-chart-red: #E45756;
+  --color-chart-teal: #72B7B2;
+  --color-chart-brown: #9D755D;
+}
